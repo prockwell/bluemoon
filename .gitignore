@@ -1,0 +1,14 @@
+# LÖVE / build artifacts
+*.love
+build/
+dist/
+
+# Local save data (high score is written to LÖVE's save dir, not here,
+# but ignore these just in case)
+highscore
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
